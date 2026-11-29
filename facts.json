@@ -2,8 +2,8 @@
   "dataset": "china-food-rules-facts",
   "homepage": "https://jiunotes.top/en/food/",
   "license": "CC BY 4.0",
-  "checked_on": "2026-11-28",
-  "count": 56,
+  "checked_on": "2026-11-29",
+  "count": 63,
   "facts": [
     {
       "id": 1,
@@ -527,6 +527,83 @@
       "checked_on": "2026-11-27",
       "added_from": "db-backfill",
       "db_fact_id": 395
+    },
+    {
+      "id": 57,
+      "topic": "tea",
+      "claim": "China has 21 tea-producing provinces and over 1,000 tea-producing counties, according to the China Tea Marketing Association.",
+      "figure": "21 provinces; 1,000+ counties tea growing scale",
+      "source_url": "https://www.ctma.com.cn/index.php/xiehuidongtai/81201.html",
+      "source_name": "China Tea Marketing Association — International Tea Day 2025 feature (中国茶叶流通协会，via 农民日报)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 470
+    },
+    {
+      "id": 58,
+      "topic": "tea",
+      "claim": "There are more than 60 tea-producing countries and regions worldwide, with 2 billion tea drinkers and about 6 million tonnes of annual output.",
+      "figure": "60+ countries; 2bn drinkers global tea at a glance",
+      "source_url": "https://www.ctma.com.cn/index.php/xiehuidongtai/81201.html",
+      "source_name": "China Tea Marketing Association — International Tea Day 2025 feature (中国茶叶流通协会，via 农民日报)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 472
+    },
+    {
+      "id": 59,
+      "topic": "tea",
+      "claim": "Green tea is unfermented and retains over 85 percent of the tea polyphenols and caffeine of fresh leaves and about 50 percent of chlorophyll, giving a \"clear soup, green leaves\" character; representative teas include Xihu Longjing and Biluochun.",
+      "figure": "85%+ polyphenols/caffeine; ~50% chlorophyll",
+      "source_url": "https://www.ctma.com.cn/index.php/xiehuidongtai/81201.html",
+      "source_name": "China Tea Marketing Association — 2025 International Tea Day feature (中国茶叶流通协会, via 农民日报)",
+      "checked_on": "2025-05-22",
+      "added_from": "db-backfill",
+      "db_fact_id": 544
+    },
+    {
+      "id": 60,
+      "topic": "tea",
+      "claim": "White tea is a lightly fermented tea (typically 5%-10%) made only by withering and drying; it is rich in amino acids especially theanine, which has a calming effect and supports immunity. Representative teas are Baihao Yinzhen and Bai Mudan.",
+      "figure": "5-10% fermentation; 2 core processes",
+      "source_url": "https://www.ctma.com.cn/index.php/xiehuidongtai/81201.html",
+      "source_name": "China Tea Marketing Association — 2025 International Tea Day feature (中国茶叶流通协会, via 农民日报)",
+      "checked_on": "2025-05-22",
+      "added_from": "db-backfill",
+      "db_fact_id": 545
+    },
+    {
+      "id": 61,
+      "topic": "tea",
+      "claim": "The 2025 International Tea Day (21 May, the sixth edition, themed \"Tea and the World, Shared by All\") had its China main event planned in Hangzhou, Zhejiang Province. The theme marked the tea as a global agricultural cultural symbol.",
+      "figure": "21 May 2025; 6th edition; main event Hangzhou",
+      "source_url": "https://www.ctma.com.cn/index.php/xiehuidongtai/81201.html",
+      "source_name": "China Tea Marketing Association — 2025 International Tea Day feature (中国茶叶流通协会, via 农民日报)",
+      "checked_on": "2025-05-22",
+      "added_from": "db-backfill",
+      "db_fact_id": 546
+    },
+    {
+      "id": 62,
+      "topic": "food",
+      "claim": "In 2024 the accommodation and catering sector value added grew 6.4 percent, year on year; nationwide online retail sales of food (eat category) among physical goods rose 16.0 percent.",
+      "figure": "accommodation/catering +6.4%; online food +16.0%",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250117_1958332.html",
+      "source_name": "National Bureau of Statistics — 2024 economic performance (2025-01-17)",
+      "checked_on": "2025-01-17",
+      "added_from": "db-backfill",
+      "db_fact_id": 564
+    },
+    {
+      "id": 63,
+      "topic": "food",
+      "claim": "In 2024 urban catering-related consumer spending and rural retail both grew: rural retail sales of consumer goods rose 4.3 percent to RMB 6,672.9 billion, faster than urban 3.4 percent, reflecting growing demand in lower-tier and rural markets for food and catering.",
+      "figure": "rural retail +4.3% vs urban +3.4%",
+      "source_url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202501/t20250117_1958327.html",
+      "source_name": "National Bureau of Statistics — Total retail sales of consumer goods, 2024 (2025-01-17)",
+      "checked_on": "2025-01-17",
+      "added_from": "db-backfill",
+      "db_fact_id": 565
     }
   ]
 }
