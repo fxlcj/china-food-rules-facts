@@ -2,8 +2,8 @@
   "dataset": "china-food-rules-facts",
   "homepage": "https://jiunotes.top/en/food/",
   "license": "CC BY 4.0",
-  "checked_on": "2026-11-29",
-  "count": 63,
+  "checked_on": "2026-11-30",
+  "count": 68,
   "facts": [
     {
       "id": 1,
@@ -604,6 +604,61 @@
       "checked_on": "2025-01-17",
       "added_from": "db-backfill",
       "db_fact_id": 565
+    },
+    {
+      "id": 64,
+      "topic": "food",
+      "claim": "China's online food-delivery safety rules, issued as State Administration for Market Regulation Order No. 123 on 27 January 2026, took effect on 1 June 2026 and replaced the 2017 measures.",
+      "figure": "2026-06-01 effective date (Order No. 123)",
+      "source_url": "https://www.gov.cn/gongbao/2026/issue_12726/202605/content_7068084.html",
+      "source_name": "State Council Gazette — SAMR Order No. 123 on Online Catering Food Safety (2026-06-01)",
+      "checked_on": "2026-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 673
+    },
+    {
+      "id": 65,
+      "topic": "food",
+      "claim": "Where a Chinese food-delivery restaurant uses 'internet + bright kitchen' live video, the platform must carry the label and keep the video for at least 14 days.",
+      "figure": "14 days minimum video retention",
+      "source_url": "https://www.gov.cn/gongbao/2026/issue_12726/202605/content_7068084.html",
+      "source_name": "State Council Gazette — SAMR Order No. 123 on Online Catering Food Safety (2026-06-01)",
+      "checked_on": "2026-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 678
+    },
+    {
+      "id": 66,
+      "topic": "food",
+      "claim": "Under China's 2026 online-catering rules, a platform that fails to correct violations such as false listings or missing labels can be fined CNY 10,000 to 100,000.",
+      "figure": "10000-100000 CNY fine for platform violations",
+      "source_url": "https://www.gov.cn/gongbao/2026/issue_12726/202605/content_7068084.html",
+      "source_name": "State Council Gazette — SAMR Order No. 123 on Online Catering Food Safety (2026-06-01)",
+      "checked_on": "2026-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 683
+    },
+    {
+      "id": 67,
+      "topic": "food",
+      "claim": "An online restaurant in China that uses false or another party's food-business credentials can be fined from CNY 10,000 up to CNY 200,000 if harm results.",
+      "figure": "10000-200000 CNY fine for false credentials (escalating)",
+      "source_url": "https://www.gov.cn/gongbao/2026/issue_12726/202605/content_7068084.html",
+      "source_name": "State Council Gazette — SAMR Order No. 123 on Online Catering Food Safety (2026-06-01)",
+      "checked_on": "2026-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 684
+    },
+    {
+      "id": 68,
+      "topic": "food",
+      "claim": "A food-delivery operator in China that fails to train couriers or keep training records can be fined CNY 5,000 to 30,000 if it does not correct the problem.",
+      "figure": "5000-30000 CNY fine for courier-training breaches",
+      "source_url": "https://www.gov.cn/gongbao/2026/issue_12726/202605/content_7068084.html",
+      "source_name": "State Council Gazette — SAMR Order No. 123 on Online Catering Food Safety (2026-06-01)",
+      "checked_on": "2026-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 685
     }
   ]
 }

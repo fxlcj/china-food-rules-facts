@@ -4,6 +4,10 @@
   rules, not cultural description). Reverted; repo back at 39 entries. Net 0.
   Quality rule first, numbers never padded (same precedent as 2026-11-10).
 
+## 2026-11-30 — DB backfill
+
+- 5 entries appended from the site's curated `verified_facts` (source URLs already re-checked at DB ingest). Append-only, deduped by claim+source.
+
 ## 2026-11-29 — DB backfill
 
 - 7 entries appended from the site's curated `verified_facts` (source URLs already re-checked at DB ingest). Append-only, deduped by claim+source.
