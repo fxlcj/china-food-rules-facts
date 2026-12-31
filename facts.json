@@ -3,7 +3,7 @@
   "homepage": "https://jiunotes.top/en/food/",
   "license": "CC BY 4.0",
   "checked_on": "2026-12-31",
-  "count": 69,
+  "count": 71,
   "facts": [
     {
       "id": 1,
@@ -670,6 +670,26 @@
       "checked_on": "2026-12-28",
       "added_from": "db-backfill",
       "db_fact_id": 9032
+    },
+    {
+      "id": 70,
+      "topic": "food_rules",
+      "claim": "State Council — regulations implementing the consumer protection law — Article 10: goods and services must carry a clearly marked name, price and pricing unit.",
+      "figure": "10",
+      "source_url": "https://www.gov.cn/zhengce/content/202403/content_6940158.htm",
+      "checked_on": "2026-12-31",
+      "recheck_by": "2027-03-31",
+      "added_from": "article-sync"
+    },
+    {
+      "id": 71,
+      "topic": "food_rules",
+      "claim": "National Forestry and Grassland Administration — Building a protected-area system centred on national parks (国家林业和草原局·构建以国家公园为主体的自然保护地体系新格局) — China's National Park Law was passed in September 2025 and took effect on 1 January 2026.",
+      "figure": "2025",
+      "source_url": "https://www.forestry.gov.cn/c/www/slfh/682878.jhtml",
+      "checked_on": "2026-12-31",
+      "recheck_by": "2027-03-31",
+      "added_from": "article-sync"
     }
   ]
 }

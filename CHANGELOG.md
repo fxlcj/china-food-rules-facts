@@ -4,6 +4,10 @@
   rules, not cultural description). Reverted; repo back at 39 entries. Net 0.
   Quality rule first, numbers never padded (same precedent as 2026-11-10).
 
+## 2026-12-31 — incremental sync from published articles
+
+- 2 entries added from official-source sentences in newly published articles; 3 candidates skipped (unreachable/non-official/duplicate source).
+
 ## 2026-12-31 — DB value sync (drift corrected)
 
 - #54 `tea`: Chinese tea is classified into six types by degree of fermentation: gr… → Chinese tea is classified into six basic types by degree of fermentati… (DB checked 2026-12-31)
