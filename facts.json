@@ -2,8 +2,8 @@
   "dataset": "china-food-rules-facts",
   "homepage": "https://jiunotes.top/en/food/",
   "license": "CC BY 4.0",
-  "checked_on": "2026-11-30",
-  "count": 68,
+  "checked_on": "2026-12-31",
+  "count": 69,
   "facts": [
     {
       "id": 1,
@@ -659,6 +659,17 @@
       "checked_on": "2026-11-29",
       "added_from": "db-backfill",
       "db_fact_id": 685
+    },
+    {
+      "id": 69,
+      "topic": "food",
+      "claim": "China's Provisions on Clearly Marking Prices and Prohibiting Price Fraud (State Administration for Market Regulation Order No. 56), published on 14 April 2022 and in force since 1 July 2022, require the name, price and pricing unit of each item to be marked, ban charging above the marked price or collecting unmarked fees, and require an itemised list before settlement where a service is paid for after consumption.",
+      "figure": "2022-07-01 effective date (Order No. 56)",
+      "source_url": "http://www.gov.cn/gongbao/content/2022/content_5699926.htm",
+      "source_name": "State Council Gazette — Provisions on Clearly Marking Prices and Prohibiting Price Fraud (SAMR Order No. 56)",
+      "checked_on": "2026-12-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 9032
     }
   ]
 }
