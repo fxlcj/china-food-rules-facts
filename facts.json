@@ -498,10 +498,10 @@
     {
       "id": 54,
       "topic": "tea",
-      "claim": "Chinese tea is classified into six basic types by degree of fermentation: green (unfermented), white (micro-fermented), yellow (lightly fermented), oolong or qing (semi-fermented), black/red (fully fermented) and dark (post-fermented). Representative teas: Xihu Longjing for green, Baihao Yinzhen for white, Junshan Yinzhen for yellow, Anxi Tieguanyin for oolong, Lapsang Souchong for black and ripe Pu-erh for dark. Reprocessed teas such as scented, compressed, instant, fruit and health teas are made from these six base types.",
+      "claim": "Chinese tea is classified into six basic categories by production process and quality characteristics: green, white, yellow, oolong (qing), black (red) and dark. By degree of fermentation the market regulator's consumer notice groups them as: green unfermented; white and yellow lightly fermented; oolong semi-fermented; black fully fermented; dark post-fermented.",
       "figure": "6 types by fermentation tea classification",
-      "source_url": "https://gjcr.moa.gov.cn/cjt/202005/t20200517_6344282.htm",
-      "source_name": "农业农村部·国际茶日「六大茶类，1分钟看懂！」（2020-05-17，来源：农民日报国际）",
+      "source_url": "https://www.samr.gov.cn/spcjs/yjjl/art/2021/art_2696af76e25c4af589267de48d7e3d5b.html",
+      "source_name": "国家市场监督管理总局·关于茶叶的消费提示（2021-05-24，来源：中国食品科学技术学会）",
       "checked_on": "2026-12-31",
       "added_from": "db-backfill",
       "db_fact_id": 393

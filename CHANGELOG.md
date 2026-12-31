@@ -4,6 +4,10 @@
   rules, not cultural description). Reverted; repo back at 39 entries. Net 0.
   Quality rule first, numbers never padded (same precedent as 2026-11-10).
 
+## 2026-12-31 text sync from DB (fact #393)
+
+- Entry #54 claim/source re-aligned with the verified fact: source page gjcr.moa.gov.cn is dead (DNS); re-sourced to SAMR consumer notice of 2021-05-24, claim trimmed to what that page states; checked_on 2026-12-31.
+
 ## 2026-12-31 — incremental sync from published articles
 
 - 2 entries added from official-source sentences in newly published articles; 3 candidates skipped (unreachable/non-official/duplicate source).
