@@ -4,6 +4,12 @@
   rules, not cultural description). Reverted; repo back at 39 entries. Net 0.
   Quality rule first, numbers never padded (same precedent as 2026-11-10).
 
+## 2026-12-31 — DB value sync (drift corrected)
+
+- #54 `tea`: Chinese tea is classified into six types by degree of fermentation: gr… → Chinese tea is classified into six basic types by degree of fermentati… (DB checked 2026-12-31)
+- #61 `tea`: The 2025 International Tea Day (21 May, the sixth edition, themed "Tea… → China's 2025 International Tea Day main event was held in Hangzhou, Zh… (DB checked 2026-12-31)
+- Direction: DB `verified_facts` re-checked later than the repo row; DB is authoritative. Figures were silently stale here until now.
+
 ## 2026-12-31 — DB backfill
 
 - 1 entries appended from the site's curated `verified_facts` (source URLs already re-checked at DB ingest). Append-only, deduped by claim+source.

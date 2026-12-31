@@ -498,11 +498,11 @@
     {
       "id": 54,
       "topic": "tea",
-      "claim": "Chinese tea is classified into six types by degree of fermentation: green (unfermented), white (5-10%), yellow (10-20%), oolong (30-70%), black/red (80-90%) and dark (100%, post-fermented). Representative teas include Xihu Longjing for green, Baihao Yinzhen for white, Junshan Yinzhen for yellow, Tieguanyin for oolong, Lapsang Souchong for black and ripe Pu-erh for dark.",
-      "figure": "6 types by fermentation 0-100% tea classification",
-      "source_url": "https://www.ctma.com.cn/index.php/xiehuidongtai/81201.html",
-      "source_name": "China Tea Marketing Association — \"2025 International Tea Day\" (农民日报, 2025-05-22)",
-      "checked_on": "2026-11-27",
+      "claim": "Chinese tea is classified into six basic types by degree of fermentation: green (unfermented), white (micro-fermented), yellow (lightly fermented), oolong or qing (semi-fermented), black/red (fully fermented) and dark (post-fermented). Representative teas: Xihu Longjing for green, Baihao Yinzhen for white, Junshan Yinzhen for yellow, Anxi Tieguanyin for oolong, Lapsang Souchong for black and ripe Pu-erh for dark. Reprocessed teas such as scented, compressed, instant, fruit and health teas are made from these six base types.",
+      "figure": "6 types by fermentation tea classification",
+      "source_url": "https://gjcr.moa.gov.cn/cjt/202005/t20200517_6344282.htm",
+      "source_name": "农业农村部·国际茶日「六大茶类，1分钟看懂！」（2020-05-17，来源：农民日报国际）",
+      "checked_on": "2026-12-31",
       "added_from": "db-backfill",
       "db_fact_id": 393
     },
@@ -575,11 +575,11 @@
     {
       "id": 61,
       "topic": "tea",
-      "claim": "The 2025 International Tea Day (21 May, the sixth edition, themed \"Tea and the World, Shared by All\") had its China main event planned in Hangzhou, Zhejiang Province. The theme marked the tea as a global agricultural cultural symbol.",
-      "figure": "21 May 2025; 6th edition; main event Hangzhou",
-      "source_url": "https://www.ctma.com.cn/index.php/xiehuidongtai/81201.html",
-      "source_name": "China Tea Marketing Association — 2025 International Tea Day feature (中国茶叶流通协会, via 农民日报)",
-      "checked_on": "2025-05-22",
+      "claim": "China's 2025 International Tea Day main event was held in Hangzhou, Zhejiang Province on 21 May 2025. Minister of Agriculture and Rural Affairs Han Jun, Governor of Zhejiang Liu Jie and FAO Director-General Qu Dongyu spoke; the ministry said China's tea output in the previous year exceeded 3.7 million tonnes, more than half of the world total, and that 23 tea-related systems are on China's list of Nationally Important Agricultural Heritage Systems, four of them Globally Important.",
+      "figure": "21 May 2025; China main event in Hangzhou date / place",
+      "source_url": "https://www.moa.gov.cn/xw/zwdt/202505/t20250521_6474102.htm",
+      "source_name": "中华人民共和国农业农村部·2025年“国际茶日”中国主场活动在浙江杭州举行（2025-05-21）",
+      "checked_on": "2026-12-31",
       "added_from": "db-backfill",
       "db_fact_id": 546
     },
