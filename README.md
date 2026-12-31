@@ -4,7 +4,7 @@ A reference for the food rules that visitors to China most often trip on: how or
 
 Every row carries **the official Chinese source that states it** and **the date it was last checked**. If you copy a figure anywhere, copy the check date with it — that is what makes the number verifiable at all.
 
-- `facts.json` — the same 53 entries, machine-readable
+- `facts.json` — the same 69 entries, machine-readable
 
 - The human-readable version, with worked examples: <https://jiunotes.top/en/food/>
 
